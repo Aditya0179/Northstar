@@ -2,6 +2,8 @@
 
 A browser based accounts payable demo for fictional company Northstar Studio. No real financial data, database, or installed software is needed.
 
+**Live demo:** [https://aditya0179.github.io/Northstar/](https://aditya0179.github.io/Northstar/)
+
 ## Run it
 
 1. Keep `index.html` and `app.js` in the same folder.
