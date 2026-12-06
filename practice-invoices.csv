@@ -1,0 +1,4 @@
+supplier,number,invoiceDate,dueDate,amount,currency,status,approver
+Willow Creek Hosting,INV-3001,2026-11-28,2026-12-12,925.00,USD,needs_approval,Finance Manager
+Brightline Office Supply,INV-3002,2026-12-01,2026-12-15,412.75,USD,approved,Operations Lead
+Atlas Courier Services,INV-3003,2026-12-03,2026-12-18,1380.00,USD,scheduled,Finance Manager

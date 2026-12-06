@@ -1,0 +1,96 @@
+date,description,reference,amount,currency,scenario
+2025-12-19,Olive Branch Design vendor payment,SIM-2512-002,-7735.54,USD,Standard payment
+2025-12-20,Olive Branch Design payment correction,SIM-2512-002,-7747.79,USD,Amount mismatch example
+2025-12-22,Blue Oak Cloud vendor payment,SIM-2512-003,-6083.02,USD,Standard payment
+2025-12-23,Blue Oak Cloud payment correction,SIM-2512-003,-6090.52,USD,Amount mismatch example
+2025-12-26,Harborlight Telecom vendor payment,SIM-2512-001,-2297.09,USD,Invoice not marked paid example
+2025-12-30,Indigo Facilities Group vendor payment,SIM-2512-004,-1094.99,USD,Standard payment
+2025-12-31,Indigo Facilities Group payment correction,SIM-2512-004,-1107.24,USD,Amount mismatch example
+2026-01-04,Pioneer Safety Supply vendor payment,SIM-2512-005,-6246.03,USD,Standard payment
+2026-01-05,Monthly bank service fee,FEE-202601,-18.5,USD,Non-invoice bank fee
+2026-01-05,Pioneer Safety Supply payment correction,SIM-2512-005,-6253.53,USD,Amount mismatch example
+2026-01-11,Juniper Analytics vendor payment,SIM-2512-007,-6380.65,USD,Standard payment
+2026-01-13,Juniper Analytics repeat transfer,SIM-2512-007,-6380.65,USD,Possible duplicate payment example
+2026-01-15,Cedar & Stone Supply vendor payment,SIM-2512-006,-4360.91,USD,Invoice not marked paid example
+2026-01-16,Quartz Data Systems vendor payment,SIM-2601-008,-3249.04,USD,Standard payment
+2026-01-18,Quartz Data Systems repeat transfer,SIM-2601-008,-3249.04,USD,Possible duplicate payment example
+2026-01-25,Lumen Energy Services vendor payment,SIM-2601-010,-5931.69,USD,Standard payment
+2026-01-27,Evergreen People Ops vendor payment,SIM-2601-009,-4450.49,USD,Invoice not marked paid example
+2026-01-27,Lumen Energy Services repeat transfer,SIM-2601-010,-5931.69,USD,Possible duplicate payment example
+2026-01-29,Summit Maintenance Co. vendor payment,SIM-2601-011,-3427.69,USD,Standard payment
+2026-02-05,Fieldnote Media vendor payment,SIM-2601-012,-7590.54,USD,Standard payment
+2026-02-05,Monthly bank service fee,FEE-202602,-19.5,USD,Non-invoice bank fee
+2026-02-11,Maple Street Catering vendor payment,SIM-2601-013,-1623.7,USD,Standard payment
+2026-02-14,Thistle & Tide Studio vendor payment,SIM-2601-014,-2052.48,USD,Invoice not marked paid example
+2026-02-16,Indigo Facilities Group vendor payment,SIM-2602-018,-3757.42,USD,Standard payment
+2026-02-20,Pioneer Safety Supply vendor payment,SIM-2602-019,-3475.22,USD,Standard payment
+2026-02-21,Granite Peak Logistics vendor payment,SIM-2602-015,-1856.62,USD,Standard payment
+2026-02-23,Northwind Freight vendor payment,SIM-2602-016,-1612.94,USD,Standard payment
+2026-02-26,Cedar & Stone Supply vendor payment,SIM-2602-020,-5143.19,USD,Standard payment
+2026-02-26,Blue Oak Cloud vendor payment,SIM-2602-017,-6823.77,USD,Invoice not marked paid example
+2026-03-01,Juniper Analytics vendor payment,SIM-2602-021,-1574.76,USD,Standard payment
+2026-03-05,Monthly bank service fee,FEE-202603,-20.5,USD,Non-invoice bank fee
+2026-03-11,Delta Office Works vendor payment,SIM-2602-023,-3434.78,USD,Standard payment
+2026-03-16,Keystone Legal Partners vendor payment,SIM-2603-024,-6808.2,USD,Standard payment
+2026-03-24,Fieldnote Media vendor payment,SIM-2603-026,-3379.48,USD,Standard payment
+2026-04-01,Maple Street Catering vendor payment,SIM-2603-027,-2628.74,USD,Standard payment
+2026-04-05,Thistle & Tide Studio vendor payment,SIM-2603-028,-3708.71,USD,Standard payment
+2026-04-05,Monthly bank service fee,FEE-202604,-21.5,USD,Non-invoice bank fee
+2026-04-09,Granite Peak Logistics vendor payment,SIM-2603-029,-2337.35,USD,Standard payment
+2026-04-18,Aperture Creative Co. vendor payment,SIM-2603-031,-2824.26,USD,Standard payment
+2026-04-18,Cedar & Stone Supply vendor payment,SIM-2604-034,-7351.54,USD,Standard payment
+2026-04-20,Juniper Analytics vendor payment,SIM-2604-035,-1283.66,USD,Standard payment
+2026-04-23,Harborlight Telecom vendor payment,SIM-2604-032,-1904.88,USD,Standard payment
+2026-04-26,Quartz Data Systems vendor payment,SIM-2604-036,-6134.58,USD,Standard payment
+2026-04-30,Delta Office Works vendor payment,SIM-2604-037,-7310.57,USD,Standard payment
+2026-05-05,Monthly bank service fee,FEE-202605,-18.5,USD,Non-invoice bank fee
+2026-05-10,Redwood Print House vendor payment,SIM-2604-039,-7660.26,USD,Standard payment
+2026-05-15,Evergreen People Ops vendor payment,SIM-2605-040,-7293.66,USD,Standard payment
+2026-05-23,Thistle & Tide Studio vendor payment,SIM-2605-042,-7492.93,USD,Standard payment
+2026-05-29,Granite Peak Logistics vendor payment,SIM-2605-043,-2676.34,USD,Standard payment
+2026-06-02,Northwind Freight vendor payment,SIM-2605-044,-2117.89,USD,Standard payment
+2026-06-05,Monthly bank service fee,FEE-202606,-19.5,USD,Non-invoice bank fee
+2026-06-09,Aperture Creative Co. vendor payment,SIM-2605-045,-5524.07,USD,Standard payment
+2026-06-18,Olive Branch Design vendor payment,SIM-2605-047,-4603.52,USD,Standard payment
+2026-06-20,Delta Office Works vendor payment,SIM-2606-051,-2338.35,USD,Standard payment
+2026-06-23,Keystone Legal Partners vendor payment,SIM-2606-052,-6850.63,USD,Standard payment
+2026-06-24,Blue Oak Cloud vendor payment,SIM-2606-048,-1414.65,USD,Standard payment
+2026-06-29,Redwood Print House vendor payment,SIM-2606-053,-1498.12,USD,Standard payment
+2026-07-04,Quartz Data Systems vendor payment,SIM-2606-050,-2274.7,USD,Standard payment
+2026-07-05,Monthly bank service fee,FEE-202607,-20.5,USD,Non-invoice bank fee
+2026-07-10,Lumen Energy Services vendor payment,SIM-2607-055,-5730.88,USD,Standard payment
+2026-07-15,Summit Maintenance Co. vendor payment,SIM-2607-056,-334.47,USD,Standard payment
+2026-07-25,Northwind Freight vendor payment,SIM-2607-058,-7852.97,USD,Standard payment
+2026-07-27,Aperture Creative Co. vendor payment,SIM-2607-059,-5008.03,USD,Standard payment
+2026-08-03,Harborlight Telecom vendor payment,SIM-2607-060,-5125.36,USD,Standard payment
+2026-08-05,Monthly bank service fee,FEE-202608,-21.5,USD,Non-invoice bank fee
+2026-08-08,Olive Branch Design vendor payment,SIM-2607-061,-1988.29,USD,Standard payment
+2026-08-18,Indigo Facilities Group vendor payment,SIM-2608-063,-7854.95,USD,Standard payment
+2026-08-21,Pioneer Safety Supply vendor payment,SIM-2608-064,-4622.74,USD,Standard payment
+2026-08-22,Evergreen People Ops vendor payment,SIM-2608-068,-1844.7,USD,Standard payment
+2026-08-30,Lumen Energy Services vendor payment,SIM-2608-069,-1514.13,USD,Standard payment
+2026-08-31,Keystone Legal Partners vendor payment,SIM-2608-066,-4246.88,USD,Standard payment
+2026-09-05,Redwood Print House vendor payment,SIM-2608-067,-1697.31,USD,Standard payment
+2026-09-05,Monthly bank service fee,FEE-202609,-18.5,USD,Non-invoice bank fee
+2026-09-09,Fieldnote Media vendor payment,SIM-2609-071,-3184.64,USD,Standard payment
+2026-09-13,Maple Street Catering vendor payment,SIM-2609-072,-1871.51,USD,Standard payment
+2026-09-23,Harborlight Telecom vendor payment,SIM-2609-074,-4160.14,USD,Standard payment
+2026-09-26,Olive Branch Design vendor payment,SIM-2609-075,-3621.52,USD,Standard payment
+2026-10-03,Blue Oak Cloud vendor payment,SIM-2609-076,-5514.11,USD,Standard payment
+2026-10-05,Monthly bank service fee,FEE-202610,-19.5,USD,Non-invoice bank fee
+2026-10-06,Indigo Facilities Group vendor payment,SIM-2609-077,-2477.46,USD,Standard payment
+2026-10-17,Cedar & Stone Supply vendor payment,SIM-2610-079,-7169.68,USD,Standard payment
+2026-10-20,Juniper Analytics vendor payment,SIM-2610-080,-1193.47,USD,Standard payment
+2026-10-27,Fieldnote Media vendor payment,SIM-2610-085,-3739.79,USD,Standard payment
+2026-10-31,Evergreen People Ops vendor payment,SIM-2610-082,-6927.06,USD,Standard payment
+2026-11-05,Lumen Energy Services vendor payment,SIM-2610-083,-454.31,USD,Standard payment
+2026-11-05,Monthly bank service fee,FEE-202611,-20.5,USD,Non-invoice bank fee
+2026-11-06,Thistle & Tide Studio vendor payment,SIM-2610-087,-4074.01,USD,Standard payment
+2026-11-09,Summit Maintenance Co. vendor payment,SIM-2610-084,-6564.06,USD,Standard payment
+2026-11-11,Granite Peak Logistics vendor payment,SIM-2611-088,-4162.54,USD,Standard payment
+2026-11-18,Olive Branch Design vendor payment,SIM-2611-089,-4197.85,USD,Standard payment
+2026-12-05,Monthly bank service fee,FEE-202612,-21.5,USD,Non-invoice bank fee
+2026-12-06,Juniper Analytics vendor payment,SIM-2611-094,-5355.34,USD,Standard payment
+2026-12-06,Quartz Data Systems vendor payment,SIM-2612-095,-5560.84,USD,Standard payment
+2026-12-06,Lumen Energy Services vendor payment,SIM-2612-097,-3874.2,USD,Standard payment
+2026-12-06,Monthly bank service fee,FEE-202612,-18.5,USD,Non-invoice bank fee

@@ -1,0 +1,102 @@
+supplier,number,invoiceDate,dueDate,amount,currency,status,approver,approvalDate,paidDate,category
+Harborlight Telecom,SIM-2512-001,2025-12-06,2026-01-05,2297.09,USD,open,,,,Office supplies
+Olive Branch Design,SIM-2512-002,2025-12-12,2026-01-11,7735.54,USD,paid,Jordan Patel,2025-12-16,2025-12-19,Logistics
+Blue Oak Cloud,SIM-2512-003,2025-12-14,2026-01-13,6083.02,USD,paid,Riley Chen,2025-12-19,2025-12-22,Facilities
+Indigo Facilities Group,SIM-2512-004,2025-12-21,2026-01-20,1094.99,USD,paid,Morgan Ellis,2025-12-23,2025-12-30,Professional services
+Pioneer Safety Supply,SIM-2512-005,2025-12-25,2026-01-24,6246.03,USD,paid,Taylor Brooks,2025-12-28,2026-01-04,Telecom
+Cedar & Stone Supply,SIM-2512-006,2025-12-26,2026-01-25,4360.91,USD,open,,,,Marketing
+Juniper Analytics,SIM-2512-007,2025-12-30,2026-01-29,6380.65,USD,paid,Riley Chen,2026-01-04,2026-01-11,People operations
+Quartz Data Systems,SIM-2601-008,2026-01-03,2026-02-02,3249.04,USD,paid,Morgan Ellis,2026-01-05,2026-01-16,Software
+Evergreen People Ops,SIM-2601-009,2026-01-07,2026-02-06,4450.49,USD,open,,,,Office supplies
+Lumen Energy Services,SIM-2601-010,2026-01-10,2026-02-09,5931.69,USD,paid,Jordan Patel,2026-01-14,2026-01-25,Logistics
+Summit Maintenance Co.,SIM-2601-011,2026-01-13,2026-02-12,3427.69,USD,paid,Riley Chen,2026-01-18,2026-01-29,Facilities
+Fieldnote Media,SIM-2601-012,2026-01-19,2026-02-18,7590.54,USD,paid,Morgan Ellis,2026-01-21,2026-02-05,Professional services
+Maple Street Catering,SIM-2601-013,2026-01-24,2026-02-23,1623.7,USD,paid,Taylor Brooks,2026-01-27,2026-02-11,Telecom
+Thistle & Tide Studio,SIM-2601-014,2026-01-25,2026-02-24,2052.48,USD,open,,,,Marketing
+Granite Peak Logistics,SIM-2602-015,2026-02-01,2026-03-03,1856.62,USD,paid,Riley Chen,2026-02-06,2026-02-21,People operations
+Northwind Freight,SIM-2602-016,2026-02-02,2026-03-04,1612.94,USD,paid,Morgan Ellis,2026-02-04,2026-02-23,Software
+Blue Oak Cloud,SIM-2602-017,2026-02-06,2026-03-08,6823.77,USD,open,,,,Office supplies
+Indigo Facilities Group,SIM-2602-018,2026-02-10,2026-03-12,3757.42,USD,paid,Jordan Patel,2026-02-14,2026-02-16,Logistics
+Pioneer Safety Supply,SIM-2602-019,2026-02-13,2026-03-15,3475.22,USD,paid,Riley Chen,2026-02-18,2026-02-20,Facilities
+Cedar & Stone Supply,SIM-2602-020,2026-02-18,2026-03-20,5143.19,USD,paid,Morgan Ellis,2026-02-20,2026-02-26,Professional services
+Juniper Analytics,SIM-2602-021,2026-02-20,2026-03-22,1574.76,USD,paid,Taylor Brooks,2026-02-23,2026-03-01,Telecom
+Quartz Data Systems,SIM-2602-022,2026-02-25,2026-03-27,4759.29,USD,open,,,,Marketing
+Delta Office Works,SIM-2602-023,2026-02-28,2026-03-30,3434.78,USD,paid,Riley Chen,2026-03-05,2026-03-11,People operations
+Keystone Legal Partners,SIM-2603-024,2026-03-04,2026-04-03,6808.2,USD,paid,Morgan Ellis,2026-03-06,2026-03-16,Software
+Summit Maintenance Co.,SIM-2603-025,2026-03-07,2026-04-06,1560.78,USD,open,,,,Office supplies
+Fieldnote Media,SIM-2603-026,2026-03-10,2026-04-09,3379.48,USD,paid,Jordan Patel,2026-03-14,2026-03-24,Logistics
+Maple Street Catering,SIM-2603-027,2026-03-17,2026-04-16,2628.74,USD,paid,Riley Chen,2026-03-22,2026-04-01,Facilities
+Thistle & Tide Studio,SIM-2603-028,2026-03-20,2026-04-19,3708.71,USD,paid,Morgan Ellis,2026-03-22,2026-04-05,Professional services
+Granite Peak Logistics,SIM-2603-029,2026-03-23,2026-04-22,2337.35,USD,paid,Taylor Brooks,2026-03-26,2026-04-09,Telecom
+Northwind Freight,SIM-2603-030,2026-03-28,2026-04-27,2157.97,USD,open,,,,Marketing
+Aperture Creative Co.,SIM-2603-031,2026-03-30,2026-04-29,2824.26,USD,paid,Riley Chen,2026-04-04,2026-04-18,People operations
+Harborlight Telecom,SIM-2604-032,2026-04-03,2026-05-03,1904.88,USD,paid,Morgan Ellis,2026-04-05,2026-04-23,Software
+Pioneer Safety Supply,SIM-2604-033,2026-04-07,2026-05-07,319.63,USD,open,,,,Office supplies
+Cedar & Stone Supply,SIM-2604-034,2026-04-13,2026-05-13,7351.54,USD,paid,Jordan Patel,2026-04-17,2026-04-18,Logistics
+Juniper Analytics,SIM-2604-035,2026-04-14,2026-05-14,1283.66,USD,paid,Riley Chen,2026-04-19,2026-04-20,Facilities
+Quartz Data Systems,SIM-2604-036,2026-04-19,2026-05-19,6134.58,USD,paid,Morgan Ellis,2026-04-21,2026-04-26,Professional services
+Delta Office Works,SIM-2604-037,2026-04-22,2026-05-22,7310.57,USD,paid,Taylor Brooks,2026-04-25,2026-04-30,Telecom
+Keystone Legal Partners,SIM-2604-038,2026-04-25,2026-05-25,5261.88,USD,open,,,,Marketing
+Redwood Print House,SIM-2604-039,2026-04-30,2026-05-30,7660.26,USD,paid,Riley Chen,2026-05-05,2026-05-10,People operations
+Evergreen People Ops,SIM-2605-040,2026-05-04,2026-06-03,7293.66,USD,paid,Morgan Ellis,2026-05-06,2026-05-15,Software
+Maple Street Catering,SIM-2605-041,2026-05-07,2026-06-06,2896.61,USD,open,,,,Office supplies
+Thistle & Tide Studio,SIM-2605-042,2026-05-10,2026-06-09,7492.93,USD,paid,Jordan Patel,2026-05-14,2026-05-23,Logistics
+Granite Peak Logistics,SIM-2605-043,2026-05-15,2026-06-14,2676.34,USD,paid,Riley Chen,2026-05-20,2026-05-29,Facilities
+Northwind Freight,SIM-2605-044,2026-05-18,2026-06-17,2117.89,USD,paid,Morgan Ellis,2026-05-20,2026-06-02,Professional services
+Aperture Creative Co.,SIM-2605-045,2026-05-24,2026-06-23,5524.07,USD,paid,Taylor Brooks,2026-05-27,2026-06-09,Telecom
+Harborlight Telecom,SIM-2605-046,2026-05-27,2026-06-26,3178.42,USD,open,,,,Marketing
+Olive Branch Design,SIM-2605-047,2026-05-31,2026-06-30,4603.52,USD,paid,Riley Chen,2026-06-05,2026-06-18,People operations
+Blue Oak Cloud,SIM-2606-048,2026-06-05,2026-07-05,1414.65,USD,paid,Morgan Ellis,2026-06-07,2026-06-24,Software
+Juniper Analytics,SIM-2606-049,2026-06-09,2026-07-09,4699.54,USD,open,,,,Office supplies
+Quartz Data Systems,SIM-2606-050,2026-06-13,2026-07-13,2274.7,USD,paid,Jordan Patel,2026-06-17,2026-07-04,Logistics
+Delta Office Works,SIM-2606-051,2026-06-15,2026-07-15,2338.35,USD,paid,Riley Chen,2026-06-20,2026-06-20,Facilities
+Keystone Legal Partners,SIM-2606-052,2026-06-17,2026-07-17,6850.63,USD,paid,Morgan Ellis,2026-06-19,2026-06-23,Professional services
+Redwood Print House,SIM-2606-053,2026-06-22,2026-07-22,1498.12,USD,paid,Taylor Brooks,2026-06-25,2026-06-29,Telecom
+Evergreen People Ops,SIM-2606-054,2026-06-25,2026-07-25,4794.06,USD,open,,,,Marketing
+Lumen Energy Services,SIM-2607-055,2026-07-01,2026-07-31,5730.88,USD,paid,Riley Chen,2026-07-06,2026-07-10,People operations
+Summit Maintenance Co.,SIM-2607-056,2026-07-05,2026-08-04,334.47,USD,paid,Morgan Ellis,2026-07-07,2026-07-15,Software
+Granite Peak Logistics,SIM-2607-057,2026-07-07,2026-08-06,6558.02,USD,open,,,,Office supplies
+Northwind Freight,SIM-2607-058,2026-07-13,2026-08-12,7852.97,USD,paid,Jordan Patel,2026-07-17,2026-07-25,Logistics
+Aperture Creative Co.,SIM-2607-059,2026-07-14,2026-08-13,5008.03,USD,paid,Riley Chen,2026-07-19,2026-07-27,Facilities
+Harborlight Telecom,SIM-2607-060,2026-07-20,2026-08-19,5125.36,USD,paid,Morgan Ellis,2026-07-22,2026-08-03,Professional services
+Olive Branch Design,SIM-2607-061,2026-07-24,2026-08-23,1988.29,USD,paid,Taylor Brooks,2026-07-27,2026-08-08,Telecom
+Blue Oak Cloud,SIM-2607-062,2026-07-27,2026-08-26,2970.58,USD,open,,,,Marketing
+Indigo Facilities Group,SIM-2608-063,2026-08-01,2026-08-31,7854.95,USD,paid,Riley Chen,2026-08-06,2026-08-18,People operations
+Pioneer Safety Supply,SIM-2608-064,2026-08-03,2026-09-02,4622.74,USD,paid,Morgan Ellis,2026-08-05,2026-08-21,Software
+Delta Office Works,SIM-2608-065,2026-08-09,2026-09-08,5075.11,USD,open,,,,Office supplies
+Keystone Legal Partners,SIM-2608-066,2026-08-11,2026-09-10,4246.88,USD,paid,Jordan Patel,2026-08-15,2026-08-31,Logistics
+Redwood Print House,SIM-2608-067,2026-08-15,2026-09-14,1697.31,USD,paid,Riley Chen,2026-08-20,2026-09-05,Facilities
+Evergreen People Ops,SIM-2608-068,2026-08-17,2026-09-16,1844.7,USD,paid,Morgan Ellis,2026-08-19,2026-08-22,Professional services
+Lumen Energy Services,SIM-2608-069,2026-08-24,2026-09-23,1514.13,USD,paid,Taylor Brooks,2026-08-27,2026-08-30,Telecom
+Summit Maintenance Co.,SIM-2608-070,2026-08-27,2026-09-26,1965.64,USD,open,,,,Marketing
+Fieldnote Media,SIM-2609-071,2026-09-01,2026-10-01,3184.64,USD,paid,Riley Chen,2026-09-06,2026-09-09,People operations
+Maple Street Catering,SIM-2609-072,2026-09-04,2026-10-04,1871.51,USD,paid,Morgan Ellis,2026-09-06,2026-09-13,Software
+Aperture Creative Co.,SIM-2609-073,2026-09-07,2026-10-07,2516.42,USD,open,,,,Office supplies
+Harborlight Telecom,SIM-2609-074,2026-09-12,2026-10-12,4160.14,USD,paid,Jordan Patel,2026-09-16,2026-09-23,Logistics
+Olive Branch Design,SIM-2609-075,2026-09-14,2026-10-14,3621.52,USD,paid,Riley Chen,2026-09-19,2026-09-26,Facilities
+Blue Oak Cloud,SIM-2609-076,2026-09-20,2026-10-20,5514.11,USD,paid,Morgan Ellis,2026-09-22,2026-10-03,Professional services
+Indigo Facilities Group,SIM-2609-077,2026-09-22,2026-10-22,2477.46,USD,paid,Taylor Brooks,2026-09-25,2026-10-06,Telecom
+Pioneer Safety Supply,SIM-2609-078,2026-09-25,2026-10-25,2639.44,USD,open,,,,Marketing
+Cedar & Stone Supply,SIM-2610-079,2026-10-01,2026-10-31,7169.68,USD,paid,Riley Chen,2026-10-06,2026-10-17,People operations
+Juniper Analytics,SIM-2610-080,2026-10-03,2026-11-02,1193.47,USD,paid,Morgan Ellis,2026-10-05,2026-10-20,Software
+Redwood Print House,SIM-2610-081,2026-10-07,2026-11-06,4096.55,USD,open,,,,Office supplies
+Evergreen People Ops,SIM-2610-082,2026-10-12,2026-11-11,6927.06,USD,paid,Jordan Patel,2026-10-16,2026-10-31,Logistics
+Lumen Energy Services,SIM-2610-083,2026-10-16,2026-11-15,454.31,USD,paid,Riley Chen,2026-10-21,2026-11-05,Facilities
+Summit Maintenance Co.,SIM-2610-084,2026-10-19,2026-11-18,6564.06,USD,paid,Morgan Ellis,2026-10-21,2026-11-09,Professional services
+Fieldnote Media,SIM-2610-085,2026-10-22,2026-11-21,3739.79,USD,paid,Taylor Brooks,2026-10-25,2026-10-27,Telecom
+Maple Street Catering,SIM-2610-086,2026-10-27,2026-11-26,4750.04,USD,open,,,,Marketing
+Thistle & Tide Studio,SIM-2610-087,2026-10-30,2026-11-29,4074.01,USD,paid,Riley Chen,2026-11-04,2026-11-06,People operations
+Granite Peak Logistics,SIM-2611-088,2026-11-03,2026-12-03,4162.54,USD,paid,Morgan Ellis,2026-11-05,2026-11-11,Software
+Olive Branch Design,SIM-2611-089,2026-11-09,2026-12-09,4197.85,USD,paid,Taylor Brooks,2026-11-12,2026-11-18,Office supplies
+Blue Oak Cloud,SIM-2611-090,2026-11-11,2026-12-11,5182.24,USD,open,,,,Logistics
+Indigo Facilities Group,SIM-2611-091,2026-11-15,2026-12-15,790.23,USD,needs_approval,Morgan Ellis,,,Facilities
+Pioneer Safety Supply,SIM-2611-092,2026-11-17,2026-12-17,4275.16,USD,approved,Morgan Ellis,2026-11-19,,Professional services
+Cedar & Stone Supply,SIM-2611-093,2026-11-22,2026-12-22,1780.73,USD,scheduled,Taylor Brooks,2026-11-25,,Telecom
+Juniper Analytics,SIM-2611-094,2026-11-26,2026-12-26,5355.34,USD,paid,Jordan Patel,2026-11-30,2026-12-06,Marketing
+Quartz Data Systems,SIM-2612-095,2026-12-01,2026-12-31,5560.84,USD,paid,Riley Chen,2026-12-06,2026-12-06,People operations
+Delta Office Works,SIM-2612-096,2026-12-05,2027-01-04,1099.58,USD,open,,,,Software
+Lumen Energy Services,SIM-2612-097,2026-12-02,2027-01-01,3874.2,USD,paid,Taylor Brooks,2026-12-05,2026-12-06,Office supplies
+Summit Maintenance Co.,SIM-2612-098,2026-12-03,2027-01-02,6553.2,USD,open,,,,Logistics
+Fieldnote Media,SIM-2612-099,2026-12-04,2027-01-03,818.3,USD,needs_approval,Morgan Ellis,,,Facilities
+Maple Street Catering,SIM-2612-100,2026-12-05,2027-01-04,3501.42,USD,approved,Morgan Ellis,2026-12-07,,Professional services
+Thistle & Tide Studio,SIM-2612-101,2026-12-06,2027-01-05,6539.84,USD,scheduled,Taylor Brooks,2026-12-09,,Telecom
